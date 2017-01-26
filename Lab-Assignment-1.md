@@ -24,6 +24,9 @@ end
 
 The result variable contains the value which is Odd from the given list of array.
 
+
+[PsuedoCode](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%201/Documentation/Odd%E2%80%A9%20Man%20Out%20problem%20pseudocode.txt)
+
 ## 2)   Create GitHub Account. Create a repository in remote Github. Clone it to local machine.
 
 ##      Create 2 (Source and Documentation) directories in local github.
