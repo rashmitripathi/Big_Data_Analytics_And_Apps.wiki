@@ -39,4 +39,4 @@ Output:
 
 Map reduce paradigm : 
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/documentation/diagram.JPG)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/documentation/diagram.jpg)
