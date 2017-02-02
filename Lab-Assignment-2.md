@@ -11,9 +11,9 @@ In spark Transformations represent references. There are many Transformation fun
 
 Action represent values. There are many Action functions: reduce(), collect(), count(), saveAsTextFile(), countByKey(), foreach()
 
-Actions used:collect(), count()
+Actions used:collect(), foreach()
 
-Transformation used: map(), flatmap()
+Transformation used: map(), flatmap(),distinct(),sortBy()
 
 [Source Code](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/source/SparkTransformationActions/src/main/scala/SparkSortWordsByLength.scala):
 
