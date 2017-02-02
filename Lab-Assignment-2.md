@@ -11,6 +11,11 @@ In spark Transformations represent references. There are many Transformation fun
 
 Action represent values. There are many Action functions: reduce(), collect(), count(), saveAsTextFile(), countByKey(), foreach()
 
+### Description:
+
+As part of this program I have first created a flatmap , then converted to lowercase and then done mapping to word size.
+
+Further collected distinct words and then collected it as list in sorted way.
 Actions used:collect(), foreach()
 
 Transformation used: map(), flatmap(),distinct(),sortBy()
@@ -31,3 +36,5 @@ Output:
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/documentation/output2.JPG)
 
 Map reduce paradigm : 
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/documentation/diagram.JPG)
