@@ -16,6 +16,8 @@ Action represent values. There are many Action functions: reduce(), collect(), c
 As part of this program I have first created a flatmap , then converted to lowercase and then done mapping to word size.
 
 Further collected distinct words and then collected it as list in sorted way.
+
+
 Actions used:collect(), foreach()
 
 Transformation used: map(), flatmap(),distinct(),sortBy()
