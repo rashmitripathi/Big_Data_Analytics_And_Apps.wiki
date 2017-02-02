@@ -15,12 +15,19 @@ Actions used:collect(), count()
 
 Transformation used: map(), flatmap()
 
-Source Code:
+[Source Code](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/source/SparkTransformationActions/src/main/scala/SparkSortWordsByLength.scala):
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/documentation/sourcecode.JPG)
 
 Sample Input:
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/documentation/input.JPG)
+
 Output:
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/documentation/output1.JPG)
+
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%202/documentation/output2.JPG)
 
 Map reduce paradigm : 
