@@ -50,7 +50,7 @@ HomePage
 
 Home Page with Input
 
-![MainFrame](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/vediopath.JPG)
+![MainFrame](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/videopath.JPG)
 
 
 Summarized data as shown in text box
