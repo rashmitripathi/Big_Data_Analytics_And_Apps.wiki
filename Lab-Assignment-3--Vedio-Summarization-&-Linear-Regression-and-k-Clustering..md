@@ -7,6 +7,11 @@ A group of primatologists wants to study the details of the daily movement, acti
 2.Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets. 
 
 
+![LinearInput](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/linearinput.JPG)
+
+![LinearOutput](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/Linearoutput.JPG)
+
+![SourceCode](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/LinearSourceCode.JPG)
 
 
 ## 2.Video Annotation:
