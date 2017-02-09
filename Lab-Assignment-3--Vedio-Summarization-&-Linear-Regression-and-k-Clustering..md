@@ -14,5 +14,16 @@ A group of primatologists wants to study the details of the daily movement, acti
 ![SourceCode](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/LinearSourceCode.JPG)
 
 
+### K-Means Clustering Method
+
+
+![kMeansInput](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/kmeansinput.JPG)
+
+![kMeansOutput](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/kmeansoutput.JPG)
+
+![SourceCode](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/kmeanssourcecode.JPG)
+
 ## 2.Video Annotation:
-Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API
+Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API.
+
+
