@@ -27,3 +27,37 @@ A group of primatologists wants to study the details of the daily movement, acti
 Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API.
 
 
+
+Input vedio
+
+![inputvideo](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/inputvideo.JPG)
+
+
+
+KeyFrames
+
+
+![KeyFrames](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/keyframes.JPG)
+
+MainFrame
+
+![MainFrame](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/mainframe.JPG)
+
+HomePage
+
+![KeyFrames](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/vedioapplicationhome.JPG)
+
+
+Home Page with Input
+
+![MainFrame](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/vediopath.JPG)
+
+
+Summarized data as shown in text box
+
+![MainFrame](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/summary.JPG)
+
+
+
+
+
