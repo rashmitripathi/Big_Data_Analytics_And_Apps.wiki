@@ -55,7 +55,7 @@ Home Page with Input
 
 Summarized data as shown in text box
 
-![MainFrame](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/summary.JPG)
+![MainFrame](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/summary.jpg)
 
 
 
