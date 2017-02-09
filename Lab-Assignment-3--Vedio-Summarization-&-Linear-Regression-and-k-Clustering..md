@@ -41,7 +41,7 @@ KeyFrames
 
 MainFrame
 
-![MainFrame](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/mainframe.JPG)
+![MainFrame](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%203/documentation/mainframe..JPG)
 
 HomePage
 
