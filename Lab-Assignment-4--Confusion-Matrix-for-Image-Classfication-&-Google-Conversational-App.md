@@ -11,15 +11,22 @@ User is shown multiple home interior decoration ideas and based on their liking,
 ### Image categories used are:
 
   val IMAGE_CATEGORIES = List("sofa","chair", "table", "wall","plant","guitar", "lamp", "basket","clock","mobile")
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Image_categories.JPG)
   
 
 ### Images used are for testing:
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Images.JPG)
+
 ### Images used for training:
 
-### Confusion matrix obtained:
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/trainimages.JPG)
 
-### Accuracy obtained:
+
+### Confusion matrix and Accuracy obtained:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/cnfusionmatrix.JPG)
 
 
 ## 2.	Google Conversion API:
