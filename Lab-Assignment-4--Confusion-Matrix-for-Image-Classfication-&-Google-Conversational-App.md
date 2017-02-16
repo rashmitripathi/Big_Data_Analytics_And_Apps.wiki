@@ -31,8 +31,49 @@ User is shown multiple home interior decoration ideas and based on their liking,
 
 ## 2.	Google Conversion API:
 
-## Build a simple application to have a conversion about the summary you had generated about your video in Lab Assignment 3 Video Annotation. 
+## Build a simple application to have a conversion about the summary you had generated about your video in Lab Assignment 
 
+
+As part of this I have used API.AI and deployed the JAR on heroku.Then the same webhook URL has been used at API.ai.
+
+
+Heroku Deployment procedure as shown below:
+
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/herokuclient.JPG)
+
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/herokuapppage.JPG)
+
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/herokuURL.JPG)
+
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/herokuonapi.JPG)
+
+
+Intents are:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Intents.JPG)
+
+
+
+Entity described are:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Intents.JPG)
+
+
+### Conversation Screenshots
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Conversation1.JPG)
+
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Conversation2.JPG)
+
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Conversation3.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Conversation4.JPG)
 
 References:
 
