@@ -34,33 +34,42 @@ User is shown multiple home interior decoration ideas and based on their liking,
 ## Build a simple application to have a conversion about the summary you had generated about your video in Lab Assignment 
 
 
-As part of this I have used API.AI and deployed the JAR on heroku.Then the same webhook URL has been used at API.ai.
+As part of this, I have used API.AI and deployed the JAR on Heroku. Then the same webhook URL has been used at API.ai.
 
 
 Heroku Deployment procedure as shown below:
 
+Create Heroku app at command  prompt.
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/herokuclient.JPG)
 
+Checked deployment at end site and then webhook URL
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/herokuapppage.JPG)
+
 
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/herokuURL.JPG)
 
 
+Associated webhook URL to API.AI
+
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/herokuonapi.JPG)
 
 
-Intents are:
+### Intents described are:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Intents.JPG)
 
+[Intents Source code](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/tree/master/Assignment%204/Source/VideoAssistant/intents)
 
 
-Entity described are:
+### Entity described is:
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Intents.JPG)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/entity.JPG)
+
+
+[EntitySource code](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/Source/VideoAssistant/entities/VideoSummary.json)
 
 
 ### Conversation Screenshots
@@ -75,6 +84,6 @@ Entity described are:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%204/documentation/Conversation4.JPG)
 
-References:
+### References:
 
-CLASS Tutorial
+Class Tutorial
