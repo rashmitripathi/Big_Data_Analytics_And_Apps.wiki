@@ -24,9 +24,6 @@ Training Images:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%205/documentation/TrainImages.JPG)
 
-Below are key descriptors for the same:
-
-
 ### Generated Histogram as:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%205/documentation/histogram.JPG)
@@ -39,14 +36,6 @@ Below are key descriptors for the same:
 ### Accuracy is :  .107
 
 
-The test data will be given as the input to the model and accuracy is determined.
-
-
-The test error is the range 0.03 to 0.09
-
-Below are the screenshots for num trees and and squared errors
-
-Accuracy is: .107
 
 ## 2.	Client Application using Spark API 
 Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application.
