@@ -4,15 +4,36 @@ Create your own dataset for Image Classification Problem. Use the workflow as di
 
 
 ## 2.	Client Application using Spark API 
-Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application. Refer to Tutorial 5 Spark API tutorial.
+Write a client application using the Spark API to connecting between Spark and your client. Your client can be either Web application or Android application.
+
+As part of this, I selected to classify weather images and given it as input to Image Classifier Scala program.
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%205/documentation/SimpleServerRunning.JPG)
+
+Front End: (making ajax call to Scala program)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%205/documentation/UI.JPG)
+
+### Correct Predictions:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%205/documentation/output1.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%205/documentation/output2.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%205/documentation/output3.JPG)
+
+### Wrong Predictions
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%205/documentation/output4.JPG)
 
 ## 3.	Google Conversion Actions API 
 Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video. 
 
-(Already done in Lab Assignment 4)
+### (Already done in Lab Assignment 4)
 
 Refer below link  for more information:
 
+https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/wiki/Lab-Assignment-4--Confusion-Matrix-for-Image-Classfication-&-Google-Conversational-App
 
 ## References
 
