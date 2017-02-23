@@ -14,7 +14,7 @@ The image data set is divided into training and testing data-
         75% of the data set is considered as training data
         25% of the data is considered as test data. 
 
-Images are classified using ### Random Forest algorithm. 
+### Images are classified using  Random Forest algorithm. Random forest (or random forests) is an ensemble classifier that consists of many decision trees and outputs the class that is the mode of the class's output by individual trees 
 
 Test Images:
 
