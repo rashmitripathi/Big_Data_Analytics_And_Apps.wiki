@@ -12,19 +12,16 @@ As part of this, we have used Decision Tree and Random Forest for image classifi
 
 Home Page:
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1.JPG)
-
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/2.JPG)
-
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/3.JPG)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(1).png)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(2).png)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(3).png)
 
 Output:
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/4.JPG)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(4).png)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(5).png)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(6).png)
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/5.JPG)
-
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/6.JPG)
 Source code:
 
 
