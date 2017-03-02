@@ -3,7 +3,34 @@
 
 As part of this, we have used Decision Tree and Random Forest for image classification and object detection.Fuzzy classification is the process of grouping elements into a fuzzy set.Fuzzy sets are sets whose elements have degrees of membership. The cartoon video is processed against JPG images as shown in below screenshots:
 
-### 
+### Input Data
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/inputdata.JPG)
+
+### Object Detection
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/feature1.JPG)
+
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/feature2.JPG)
+
+### Feature extraction for cartoon.jpg file
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/cartoonFeature.JPG)
+
+### Feature extraction for cartoon.jpg file
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/cartoonFeature.JPG)
+
+### Confusion Matrix and Accuracy using Random Forest
+
+### Accuracy is 33%
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/ConfusionMatrixUsingRF.JPG)
+
+### Confusion Matrix and Accuracy using Decision Tree
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/ConfusionMatrixUsingFuzzy.JPG)
 
 
 ##2.Write an Android application 
@@ -12,7 +39,11 @@ As part of this, we have used Decision Tree and Random Forest for image classifi
 
 The following source code uses Clarifai API for Image Classification.
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/sourcecode.jpg)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/sourcecode.JPG)
+
+###Clarifai Android Output
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/clarifyandroidOutput.JPG)
 
 ### Home Page:
 
