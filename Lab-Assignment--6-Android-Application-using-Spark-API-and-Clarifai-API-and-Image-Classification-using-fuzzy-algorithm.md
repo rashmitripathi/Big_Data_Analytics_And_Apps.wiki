@@ -18,10 +18,6 @@ As part of this, we have used Decision Tree and Random Forest for image classifi
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/cartoonFeature.JPG)
 
-### Feature extraction for cartoon.jpg file
-
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/cartoonFeature.JPG)
-
 ### Confusion Matrix and Accuracy using Random Forest
 
 ### Accuracy is 33%
@@ -54,17 +50,16 @@ The following source code uses Clarifai API for Image Classification.
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(2).png)
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(3).png)
 
 ### Output:
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(4).png)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(3).png)
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(4).png)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(5).png)
 
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1%20(6).png)
 
 Source code:
 
