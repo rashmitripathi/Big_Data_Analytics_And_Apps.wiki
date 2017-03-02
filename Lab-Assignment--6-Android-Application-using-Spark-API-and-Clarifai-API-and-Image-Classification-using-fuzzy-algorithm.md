@@ -10,7 +10,21 @@ As part of this, we have used Decision Tree and Random Forest for image classifi
 ## 1)	Image classification (fuzzy) and object detection through the Spark API  
 ## 2)	Image classification/object detection using Clarifai API https://www.clarifai.com/api
 
+Home Page:
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/1.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/2.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/3.JPG)
+
+Output:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/4.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/5.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%206/documentation/6.JPG)
 Source code:
 
 
