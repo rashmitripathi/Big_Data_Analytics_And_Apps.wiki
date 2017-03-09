@@ -12,15 +12,16 @@ Following is the output using random data:
 
 
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/documentation/graph1.JPG)
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/documentation/graph2.JPG)
 
 Source Code
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/documentation/graph1.JPG)
 
 Using Boston Housing Dataset:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/documentation/graph.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/documentation/graph4.JPG)
 
 Source Code
 
