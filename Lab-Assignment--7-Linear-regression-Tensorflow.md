@@ -6,7 +6,7 @@
 
 I have implemented linear regression using two datasets. One from Boston Housing set and other weight bias own dataset.
 
-DataSet 1:
+### DataSet 1:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/documentation/dataset1.JPG)
 
@@ -22,15 +22,13 @@ Source Code
 
 [https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/source/TensorflowLinearRegression/LinearRegressionPlot.py](Using Random Data)
 
-Using Boston Housing Dataset:
+### Using Boston Housing Dataset:
 
 DataSet2:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/documentation/dataset2.JPG)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/documentation/graph.JPG)
-
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%207/documentation/graph4.JPG)
 
 Source Code
 
