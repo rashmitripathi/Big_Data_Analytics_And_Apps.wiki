@@ -50,6 +50,17 @@ Histograms
 
 ### 2.	Develop a Cardboard App that is relevant to your own project
 ### 360 Video Viewer with an additional feature such as 
+
+360 Video viewer:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/toward%20sea%20wave.png)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/picture%202.png)
+
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/upwards.png)
+
+
 ### a.	Spatial audio: 
 ### i.	https://developers.google.com/vr/android/spatial-audio
 ### ii.	https://developers.google.com/vr/ios/ndk/reference/group/audio
