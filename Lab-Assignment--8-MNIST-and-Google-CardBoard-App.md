@@ -71,3 +71,11 @@ I have created the demo of treasure hunt as shown in screen shots below:
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/Spatial%20Audio.png)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/TreasureHunt.png)
+
+
+References:
+
+* https://developers.google.com/maps/ spatial audio
+* https://developers.google.com/vr/concepts/spatial-audio 
+* Class tutorial
+*https://developers.google.com/vr/android/get-started
