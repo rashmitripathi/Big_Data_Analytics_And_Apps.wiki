@@ -6,9 +6,9 @@ MNIST is a simple computer vision dataset. It consists of images of handwritten 
 
 The following steps are followed:
 
-Create a softmax regression function that is a model for recognizing MNIST digits, based on looking at every pixel in the image
-Use Tensorflow to train the model to recognize digits by having it "look" at thousands of examples (and run our first Tensorflow session to do so)
-Check the model's accuracy with our test data
+* Create a softmax regression function that is a model for recognizing MNIST digits, based on looking at every pixel in the image
+* Use Tensorflow to train the model to recognize digits by having it "look" at thousands of examples (and run our first Tensorflow session to do so)
+* Check the model's accuracy with our test data
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/inputdata.JPG)
 
