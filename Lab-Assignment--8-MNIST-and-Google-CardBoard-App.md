@@ -59,3 +59,15 @@ Histograms
 ### i.	https://developers.google.com/vr/android/samples/treasure-hunt#handling_inputs
 ### d.	Game: 
 ### i.	https://developers.google.com/vr/android/samples/treasure-hunt
+
+I have created the demo of treasure hunt as shown in screen shots below:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/360%20View.png)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/HeadTrack.png)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/Input%20Tracking.png)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/Spatial%20Audio.png)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%208/documentation/TreasureHunt.png)
