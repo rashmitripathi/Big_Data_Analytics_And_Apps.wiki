@@ -34,6 +34,28 @@ After deploying log files to tensorboard:
 
 ###  2.Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features.Google Conversation APIb.Question answering for images.Connect it to Clarifai API or Spark API 
 
+Created RashmImageApp Aiistant at api.ai
+
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/9.JPG)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/10.JPG)
+
+Heroku deployment
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/8.JPG)
+
+On starting NPM start page
+
+
+Output
+
+
+Clarifai API:
+
+
+
+### References:
+
+https://github.com/tylerjroach/eventsource-android
+http://stackoverflow.com/questions/18903760/server-sent-events-in-android
+https://kaazing.com/doc/5.0/amqp_client_docs/apidoc/client/java/amqp/client/com/kaazing/net/sse/SseEventSourceFactory.html
