@@ -44,14 +44,29 @@ Heroku deployment
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/8.JPG)
 
-On starting NPM start page
+On starting NPM ,start page and google conversation window:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/12.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/11.JPG)
 
 
-Output
+Output:
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/13.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/14.JPG)
+
+
+Heroku Logs:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/15.JPG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/16.JPG)
 
 Clarifai API:
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%209/documentation/19.JPG)
 
 
 ### References:
