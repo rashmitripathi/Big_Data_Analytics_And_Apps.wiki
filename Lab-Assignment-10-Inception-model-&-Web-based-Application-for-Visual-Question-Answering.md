@@ -51,13 +51,21 @@ Screenshots are below:
 
 ## ###  2.Develop a Web-based Application for Visual Question Answering that is relevant to your own project.
 
+Running application through pycharm terminal using Flask as shwon below
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/18.PNG)
+
+### Home Page
+
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/15.PNG)
+
+### Predictions
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/16.PNG)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/17.PNG)
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/18.PNG)
+###Google Cnversation API
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/19.PNG)
 
