@@ -1,17 +1,22 @@
 ## ### 1.TensorFlow Programming: Write a TensorFlow program for the following Task. 
-a. Retrain Inception Model final layer for Image Dataset that is not covered in class. Report accuracy etc. 
-b. Visualizations (Tensor Board): training, loss, weights etc. and validation 
-c. Report Confusion Matrix for training and validation/testing.
+
+Inception Model is a deep convolutional neural network architecture which was responsible for setting the new state of the art for classification and detection in the ImageNet Large-Scale Visual Recognition Challenge . The main hallmark of this architecture is the improved utilization of the computing resources inside the network. This was achieved by a carefully crafted design that allows for increasing the depth and width of the network while keeping the computational budget constant.
+
+## a. Retrain Inception Model final layer for Image Dataset that is not covered in class. Report accuracy etc. 
+
+My dataset is of cars images. They are respectively categorized as SUV,sports and Jeep.
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/1.PNG)
-
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/2.PNG)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/3.PNG)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/4.PNG)
 
-![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/5.PNG)
+## Test Accuracy as shown in screenshot is 89.5% on 200 iterations
+
+## b. Visualizations (Tensor Board): training, loss, weights etc. and validation 
+
+Screenshots are below:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/6.PNG)
 
@@ -32,10 +37,19 @@ c. Report Confusion Matrix for training and validation/testing.
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/14.PNG)
 
 
-## ###  2.Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features
-a.Web application for Visual Question answering
- b.Connect the web application to TensorFlow API
- c.(Bonus) conversation Q/A application using Google Conversation Action API
+## c. Report Confusion Matrix for training and validation/testing.
+
+Source code for consusion matrix:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/2.PNG)
+
+Output:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/5.PNG)
+
+
+
+## ###  2.Develop a Web-based Application for Visual Question Answering that is relevant to your own project.
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/15.PNG)
 
