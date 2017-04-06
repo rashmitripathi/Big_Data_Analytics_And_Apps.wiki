@@ -12,7 +12,7 @@ My dataset is of cars images. They are respectively categorized as SUV,sports an
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/4.PNG)
 
-## Test Accuracy as shown in screenshot is 89.5% on 200 iterations
+### Test Accuracy as shown in screenshot is 89.5% on 200 iterations
 
 ## b. Visualizations (Tensor Board): training, loss, weights etc. and validation 
 
@@ -39,11 +39,11 @@ Screenshots are below:
 
 ## c. Report Confusion Matrix for training and validation/testing.
 
-Source code for consusion matrix:
+### Source code for confusion matrix:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/2.PNG)
 
-Output:
+### Output:
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/5.PNG)
 
