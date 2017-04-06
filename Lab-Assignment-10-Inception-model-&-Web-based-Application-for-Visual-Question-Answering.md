@@ -31,6 +31,12 @@ c. Report Confusion Matrix for training and validation/testing.
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/14.PNG)
 
+
+## ###  2.Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features
+a.Web application for Visual Question answering
+ b.Connect the web application to TensorFlow API
+ c.(Bonus) conversation Q/A application using Google Conversation Action API
+
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/15.PNG)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/16.PNG)
@@ -42,8 +48,3 @@ c. Report Confusion Matrix for training and validation/testing.
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/19.PNG)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/20.PNG)
-
-## ###  2.Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features
-a.Web application for Visual Question answering
- b.Connect the web application to TensorFlow API
- c.(Bonus) conversation Q/A application using Google Conversation Action API
