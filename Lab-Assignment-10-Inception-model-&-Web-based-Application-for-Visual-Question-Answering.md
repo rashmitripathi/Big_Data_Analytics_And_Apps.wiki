@@ -65,8 +65,12 @@ Running application through pycharm terminal using Flask as shown below
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/17.PNG)
 
-### Integration with Google Cnversation API
+### Integration with Google Conversation API
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/19.PNG)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2010/documentation/20.PNG)
+
+### Refrences
+
+Class Tutorial
