@@ -5,8 +5,15 @@
 
 As we can see changed beam to 4 which helped in generating 4 captions.
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/1.PNG)
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/2.PNG)
 
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/3.PNG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/4.PNG)
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/5.PNG)
 
 ### 2.Web based Q and Aa.Develop 
 ### a. web based question and answering system similar to that covered in class. 
