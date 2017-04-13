@@ -7,11 +7,24 @@ As we can see changed beam to 4 which helped in generating 4 captions.
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/1.PNG)
 
+Output:
+
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/2.PNG)
+
+Image 1:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/source/ShowAndTell/a.jpg)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/3.PNG)
 
+Image 2:
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/source/ShowAndTell/b.jpg)
+
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/4.PNG)
+
+Image 3:
+
+![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/source/ShowAndTell/c.jpg)
 
 ![](https://github.com/rashmitripathi/Big_Data_Analytics_And_Apps/blob/master/Assignment%2011/documentation/task%201%20screenshots/5.PNG)
 
