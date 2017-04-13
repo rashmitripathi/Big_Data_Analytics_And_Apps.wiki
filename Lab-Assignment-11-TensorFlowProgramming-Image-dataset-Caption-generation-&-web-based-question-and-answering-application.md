@@ -3,6 +3,11 @@
 ### b.Generate 4 captions for each image. (Beam Search k=4)In the Wiki Page, include a brief description of your dataset and your approach/results for this task. 
 
 
+As we can see changed beam to 4 which helped in generating 4 captions.
+
+
+
+
 ### 2.Web based Q and Aa.Develop 
 ### a. web based question and answering system similar to that covered in class. 
 ### b.Develop Q & A that is related to your project
